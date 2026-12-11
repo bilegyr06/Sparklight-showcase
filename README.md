@@ -6,7 +6,6 @@ A mobile estate visitor-access and resident services prototype built with React 
 
 [![Watch the application walkthrough](https://img.youtube.com/vi/VlQIVqcNQFY/0.jpg)](https://youtube.com/shorts/VlQIVqcNQFY)
 
-[Watch the screen recording on YouTube](https://youtube.com/shorts/VlQIVqcNQFY)
 
 ## Features
 
